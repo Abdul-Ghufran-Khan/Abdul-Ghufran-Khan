@@ -1,149 +1,83 @@
-<div align="center">
-
-<h1>Hi, I'm Abdul Ghufran</h1>
-
-<h2>Cloud Data Engineer | Blockchain Developer | MERN Developer | Pakistan</h2>
-
-<a href="https://abdulghufran-portfolio.vercel.app">Portfolio</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://linkedin.com/in/abdul-ghufran">LinkedIn</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="mailto:abdulghufran267@gmail.com">Email</a>
-&nbsp;&nbsp;|&nbsp;&nbsp;
-<a href="https://fb.com/abdul.ghufran.75">Facebook</a>
-
-</div>
-
-I am a Full Stack and Frontend Developer from Pakistan. I build data pipelines and dashboards, smart contracts with Solidity and Foundry, and responsive, modern, and user-friendly web applications. My work focuses on turning raw data into clear reports, writing tested blockchain code, and creating useful products that solve real problems.
-
-<h2>Current Focus</h2>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Data Engineering</b><br><br>
-      Building data pipelines and reports with Microsoft Fabric, Power BI, Python, SQL, and AWS.
-    </td>
-    <td width="50%" valign="top">
-      <b>Blockchain Development</b><br><br>
-      Writing and testing smart contracts with Solidity, Foundry, OpenZeppelin, and Chainlink.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Full Stack Development</b><br><br>
-      Developing complete MERN applications with React, Next.js, Node.js, Express, and MongoDB.
-    </td>
-    <td width="50%" valign="top">
-      <b>Cloud Growth</b><br><br>
-      Expanding my cloud data skills with Azure, Databricks, and Google Cloud.
-    </td>
-  </tr>
-</table>
-
-<h2>Technical Skills</h2>
-
-<table>
-  <tr>
-    <th align="left">Category</th>
-    <th align="left">Technologies</th>
-  </tr>
-  <tr>
-    <td><b>Cloud and Data</b></td>
-    <td>Microsoft Fabric, Power BI, AWS, Python, SQL</td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>MongoDB, relational databases</td>
-  </tr>
-  <tr>
-    <td><b>Web Development</b></td>
-    <td>React, Next.js, HTML, CSS, JavaScript, Node.js, Express, Bootstrap</td>
-  </tr>
-  <tr>
-    <td><b>Blockchain</b></td>
-    <td>Solidity, Foundry, OpenZeppelin, Chainlink</td>
-  </tr>
-  <tr>
-    <td><b>Developer Tools</b></td>
-    <td>Git, GitHub, VS Code</td>
-  </tr>
-</table>
-
-<h2>Featured Projects</h2>
-
-<table>
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">Overview</th>
-  </tr>
-  <tr>
-    <td><b>Blockchain Projects</b></td>
-    <td>22 Foundry projects, including ERC-20 and ERC-721 tokens, an NFT marketplace, a multi-signature wallet, UUPS upgradeable contracts, stablecoins, a Chainlink CCIP bridge, and an upgradeable escrow contract.<br><a href="https://github.com/Abdul-Ghufran-Khan/Blockchain-Projects">View Project</a></td>
-  </tr>
-  <tr>
-    <td><b>Cloud Data Engineering Projects</b></td>
-    <td>AWS data engineering projects, including an AWS Glue to Redshift ETL pipeline, an S3, Lambda, and CloudWatch project, and an Apache Airflow data engineering project.<br><a href="https://github.com/Abdul-Ghufran-Khan/CDE-PROJECTS">View Project</a></td>
-  </tr>
-  <tr>
-    <td><b>Amazon Sales Report</b></td>
-    <td>Sales reporting dashboard built from Amazon sales data.<br><a href="https://github.com/Abdul-Ghufran-Khan/Amazon_Sales_Report">View Project</a></td>
-  </tr>
-  <tr>
-    <td><b>Doctor Appointment System</b></td>
-    <td>Web application for booking doctor appointments, built with Next.js.<br><a href="https://doctor-appointment-system-teal.vercel.app">Open Live Project</a> | <a href="https://github.com/Abdul-Ghufran-Khan/Doctor-Appointment-System">View Source</a></td>
-  </tr>
-</table>
-
-<h2>Other Projects</h2>
-
-<table>
-  <tr>
-    <td><b>SMIT Microfinance</b><br>Microfinance web application with a React frontend and a separate backend.<br><a href="https://smit-microfinance.netlify.app">Live Project</a> | <a href="https://github.com/Abdul-Ghufran-Khan/smit-microfinance-frontend">Source Code</a></td>
-    <td><b>Transaction Dashboard</b><br>Dashboard for viewing and analysing transaction data.<br><a href="https://github.com/Abdul-Ghufran-Khan/Transaction_Dashboard">Source Code</a></td>
-  </tr>
-  <tr>
-    <td><b>Real Estate</b><br>Real estate web application built with JavaScript.<br><a href="https://real-estate-hazel.vercel.app">Live Project</a> | <a href="https://github.com/Abdul-Ghufran-Khan/Real-Estate">Source Code</a></td>
-    <td><b>Quiz App</b><br>Interactive quiz application built with Next.js.<br><a href="https://next-quiz-app-hazel.vercel.app">Live Project</a> | <a href="https://github.com/Abdul-Ghufran-Khan/Quiz-app">Source Code</a></td>
-  </tr>
-</table>
-
-<h2>GitHub Overview</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Abdul-Ghufran-Khan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdul-Ghufran-Khan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdul-Ghufran-Khan&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak">
-
-</div>
-
-<h2>Connect</h2>
-
-<table>
-  <tr>
-    <td><b>Email</b></td>
-    <td><a href="mailto:abdulghufran267@gmail.com">abdulghufran267@gmail.com</a></td>
-  </tr>
-  <tr>
-    <td><b>LinkedIn</b></td>
-    <td><a href="https://linkedin.com/in/abdul-ghufran">Abdul Ghufran</a></td>
-  </tr>
-  <tr>
-    <td><b>Portfolio</b></td>
-    <td><a href="https://abdulghufran-portfolio.vercel.app">View Portfolio</a></td>
-  </tr>
-  <tr>
-    <td><b>Facebook</b></td>
-    <td><a href="https://fb.com/abdul.ghufran.75">Abdul Ghufran</a></td>
-  </tr>
-  <tr>
-    <td><b>GitHub</b></td>
-    <td><a href="https://github.com/Abdul-Ghufran-Khan">Abdul-Ghufran-Khan</a></td>
-  </tr>
-</table>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=ABDUL+GHUFRAN+KHAN;MERN+Stack+Developer;Frontend+Developer;Cloud+Data+Engineering+Learner" alt="Typing SVG" />
+</h1>
 
 <p align="center">
-  <strong>Thanks for visiting my profile</strong>
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4ebb-9b6d-4d3755e7b84d.gif" width="180" alt="Logo" />
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdul-ghufran-khan&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Pakistan-%230A66C2?style=for-the-badge&logo=mapbox&logoColor=white" alt="Pakistan" />
+  <img src="https://img.shields.io/badge/Focus-MERN%20Stack-00C2FF?style=for-the-badge" alt="Focus" />
+</p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-9d7c3a4e2f99.gif" width="100%" height="8px" alt="divider" />
+</div>
+
+## About Me
+
+<p align="justify">
+  I am a passionate <strong>Full Stack / Frontend Developer</strong> from Pakistan, focused on creating responsive, modern, and user-friendly web experiences. I enjoy building real-world products, solving practical problems, and continuously improving my skills in development and design.
+</p>
+
+- 🌱 Currently learning <strong>Cloud Data Engineering</strong>
+- 💼 Interested in <strong>MERN Stack</strong> and <strong>Frontend Development</strong>
+- 🚀 Building projects that combine design, logic, and usability
+- 📫 Reach me at <strong>abdulghufran267@gmail.com</strong>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="coding animation" />
+</div>
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdul-ghufran-khan&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdul-ghufran-khan&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdul-ghufran-khan&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/abdul-ghufran" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://fb.com/abdul.ghufran.75" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="mailto:abdulghufran267@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-9d7c3a4e2f99.gif" width="100%" height="8px" alt="footer divider" />
+</div>
+
+<p align="center">
+  <strong>Thanks for visiting my profile 👋</strong>
+</p>
+
